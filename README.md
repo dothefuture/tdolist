@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 # CLI Todo
 
@@ -38,6 +38,3 @@ python main.py done 1
 python main.py remove 1
 ```
 
-=======
-# TODO_LIST
->>>>>>> 
